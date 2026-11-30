@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T20:45:22+08:00",
-  "generatedAt": "2026-11-30T20:45:22+08:00",
+  "updatedAt": "2026-11-30T21:45:11+08:00",
+  "generatedAt": "2026-11-30T21:45:11+08:00",
   "tagline": "重要的事，清楚地摆在眼前。",
   "keywords": [
     "亚太会议",
@@ -20,10 +20,26 @@
   "items": [
     {
       "kind": "brief",
-      "title": "AWS 推出 AI 原生办公套件 Quick",
-      "summary": "亚马逊 AWS 推出办公软件 Quick 系列，包含文字处理 Quick Docs、表格 Quick Sheets 与演示文稿 Quick Slides，号称“AI 原生办公套件”，可由 AI 智能体根据最新数据自动更新内容、按环境变化重排演示文稿。Quick Docs 将于12月提供预览版，Sheets 与 Slides 预览版为2027年1月。",
-      "impact": "办公套件市场多了一家云厂商竞争者，企业采购时多一个选项；但功能成熟度、格式兼容与迁移成本仍待验证，短期内难以替代现有办公生态。",
-      "nextStep": "关注12月 Quick Docs 预览版的功能边界与定价。",
+      "title": "海盗船与英伟达合作推出企业级 AI 服务器",
+      "summary": "海盗船宣布与英伟达合作，旗下 FlexGrid VisionStream 服务器平台通过英伟达 RTX PRO 生态验证，推出 Corsair PRO FlexGrid VisionStream 4U 服务器，最多支持 8 块 RTX PRO 6000 Blackwell GPU，面向企业级 XR 与 AI 部署。",
+      "impact": "对读者意味着企业级 AI 与 XR 算力供给继续扩容，软硬件生态的兼容性验证成为采购参考。",
+      "nextStep": "关注该服务器平台的实际出货时间与客户采用情况。",
+      "urgency": "medium",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/034/718.htm",
+      "publishedAt": "2026-11-30T21:29:45+08:00",
+      "hits": [
+        "前沿AI",
+        "英伟达",
+        "黄仁勋"
+      ]
+    },
+    {
+      "kind": "brief",
+      "title": "亚马逊 AWS 推出 AI 原生办公套件 Quick",
+      "summary": "亚马逊推出 Quick 系列办公软件，包含文字处理 Quick Docs、表格 Quick Sheets 和演示文稿 Quick Slides，号称 AI 原生，可使用 AI 智能体完成部分工作。Quick Docs 12 月提供预览版，另两款 2027 年 1 月提供预览版。",
+      "impact": "对读者意味着办公套件市场的 AI 竞争加剧，企业选择办公工具时多了一个 AI 原生选项。",
+      "nextStep": "关注 12 月预览版的实际功能与定价。",
       "urgency": "medium",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/034/691.htm",
@@ -34,10 +50,10 @@
     },
     {
       "kind": "brief",
-      "title": "千问 Qwen4-Max API 输出速度提升至 100+ tokens/s",
-      "summary": "阿里千问11月30日宣布，Qwen4-Max API 输出速度提升至100+ tokens/s，价格不变：输入（缓存命中）0.5元/百万 Tokens、输入10元/百万 Tokens、输出30元/百万 Tokens。该模型采用 MoE 架构，主干参数规模2.4万亿，原生支持视觉理解与100万 Token 上下文。",
-      "impact": "同等价格下吞吐提升，直接降低高频调用与长上下文场景的时间成本，对做批量推理、文档处理的开发者更实际。",
-      "nextStep": "关注后续小尺寸模型的开源计划与API限流规则。",
+      "title": "阿里千问 Qwen4-Max API 输出速度提至 100+ tokens/s",
+      "summary": "阿里千问宣布 Qwen4-Max API 输出速度提升至 100+ tokens/s，价格不变。该模型采用 MoE 架构，主干参数规模 2.4 万亿，原生支持视觉理解，并提供 100 万 Token 上下文窗口。",
+      "impact": "对开发者意味着在价格不变的情况下获得更快响应，长上下文与多模态应用的落地成本压力有所缓解。",
+      "nextStep": "关注后续开源小尺寸模型的发布节奏与 API 稳定性。",
       "urgency": "medium",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/034/656.htm",
@@ -50,25 +66,26 @@
     },
     {
       "kind": "brief",
-      "title": "OpenAI 请求印度法院裁定版权法不适用海外训练",
-      "summary": "OpenAI 于11月21日向德里高等法院提交文件，请求裁定印度版权法不适用于在海外服务器上进行的AI模型训练，并称仅访问内容不构成侵权。此前印度新闻机构 ANI 于今年4月起诉其未经授权使用新闻内容训练 ChatGPT；印度是 ChatGPT 用户最多的市场之一。",
-      "impact": "判决将决定出版商能否在模型被使用地起诉，直接关系AI企业在全球的内容授权成本与合规路径，也会影响其他司法辖区的类似诉讼。",
-      "nextStep": "关注德里高等法院是否受理该请求及裁定理由。",
+      "title": "联发科拟筹 450 亿新台币贷款加码 AI 芯片",
+      "summary": "联发科正与多家银行洽谈约 450 亿新台币银团贷款，所得款项主要用于一般营运资金，以配合多家大型科技企业自研 AI 芯片需求。其首款定制 AI 芯片预计 2026 年第四季度贡献约 25 亿美元营收。",
+      "impact": "对读者意味着定制 AI 芯片产业链继续扩张，联发科在数据中心市场的角色加重。",
+      "nextStep": "关注贷款谈判结果与定制芯片客户名单。",
       "urgency": "medium",
       "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/034/651.htm",
-      "publishedAt": "2026-11-30T18:21:21+08:00",
+      "sourceUrl": "https://www.ithome.com/1/034/585.htm",
+      "publishedAt": "2026-11-30T17:28:37+08:00",
       "hits": [
-        "前沿AI"
+        "前沿AI",
+        "芯片"
       ]
     },
     {
       "kind": "brief",
       "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0",
-      "summary": "小米11月30日发布并开源4B多模态模型 Xiaomi-Lens-0，可依据自然语言指令识别画面目标、用边界框定位并沿轮廓分割，作答时同步标出依据区域。该能力已用于 HyperOS 4 与超级小爱2.0的灵感球，在小米18 Fold、REDMI K100 等机型上线。",
-      "impact": "小参数多模态模型开源，降低了开发者做屏幕理解类交互的门槛，也把手机上的操作从截屏、上传、框选压缩为“一拖一句话”，端侧AI应用的实现成本随之下降。",
-      "nextStep": "关注模型权重发布渠道与许可证条款，以及第三方机型的适配进度。",
-      "urgency": "low",
+      "summary": "小米发布并开源 4B 多模态模型 Xiaomi-Lens-0，可识别画面目标、用边界框定位并沿轮廓分割，文字作答与区域分割由同一模型完成，已用于小米 18 Fold、REDMI K100 等机型的灵感球功能。",
+      "impact": "对读者意味着手机端多模态交互进一步向系统级整合，开源模型也可能被其他厂商用于类似屏幕理解功能。",
+      "nextStep": "关注该模型在更多机型上的适配与开发者调用反馈。",
+      "urgency": "medium",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/034/580.htm",
       "publishedAt": "2026-11-30T17:13:49+08:00",
@@ -78,56 +95,41 @@
     },
     {
       "kind": "brief",
-      "title": "Sakana AI CEO：基础模型是贬值最快的资产之一",
-      "summary": "Sakana AI 首席执行官 David Ha 接受 CNBC 采访时称，基础模型是人类历史上贬值最快的资产之一，从零开始训练正逐渐变得可行。公司成立三年来未把资金投入大型基础模型训练，去年完成2亿美元B轮融资后转向开发 Sawara，计划2027年先推本地部署的小型版本。",
-      "impact": "这是模型层价值可能向应用、数据侧转移的一家之言，对判断AI公司的投入方向有参考意义，但需与融资节奏和产品落地对照，不宜单凭一句话下结论。",
-      "nextStep": "关注 Sawara 在2027年的发布节奏与目标客户。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/034/577.htm",
-      "publishedAt": "2026-11-30T17:04:58+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "AI大模型周榜：Gemini 4 Neon 登综合榜第三",
-      "summary": "Arena 第48周榜单显示，谷歌 Gemini 4 Neon（xHigh）首次入榜，就以1512分位列综合榜第3；字节跳动 Seedream 5.5 首次入榜，即拿下AI生图榜第11名，ELO 1296分，是排名最高的国产模型；Anthropic Claude Opus 4.8（High）位列第30名。",
-      "impact": "这份榜单反映用户盲测偏好，而不是绝对能力：谷歌在综合榜头部占优，国产模型在生图等细分赛道追赶。对读者来说，它是观察模型竞争格局变化的一个低成本参照。",
-      "nextStep": "关注新模型累积投票量后的排名变动，以及国产模型在综合榜上的位次。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/034/506.htm",
-      "publishedAt": "2026-11-30T16:01:33+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "alert",
       "title": "特朗普对华立场软化引发两党议员不满",
-      "summary": "特朗普对习近平示好、并支持黄仁勋复职的举动，引发两党对华鹰派不满。民主党人抨击总统将企业利润置于国家安全之上；报道称，共和党人也可能对特朗普的对华政策发起挑战。",
-      "impact": "这意味着美国对华政策的内部分歧在扩大，涉华科技与贸易议题的推进节奏可能出现反复；关注相关行业的人需要把国会层面的牵制动作计入判断。",
-      "nextStep": "关注两党议员针对对华政策的提案，以及白宫在出口管制、人事任命上的后续表态。",
+      "summary": "特朗普对习近平示好并支持黄仁勋复职，引发两党对华鹰派不满。民主党人抨击总统将企业利润置于国家安全之上，共和党人也可能对特朗普的对华政策发起挑战。",
+      "impact": "对读者意味着美国对华科技政策存在内部分歧，英伟达等企业在华业务可能受到国会压力牵制。",
+      "nextStep": "关注美国国会两党后续对华政策动作及英伟达相关许可进展。",
       "urgency": "high",
       "source": "纽约时报中文网",
       "sourceUrl": "https://cn.nytimes.com/usa/20261130/trump-china-critics-nvidia/?utm_source=RSS",
       "publishedAt": "2026-11-30T10:31:56+08:00",
       "hits": [
+        "英伟达",
         "黄仁勋"
       ]
     },
     {
       "kind": "brief",
-      "title": "金正恩将对中国进行国事访问",
-      "summary": "金正恩应习近平邀请对中国进行国事访问，中方首次将该访问定性为“国事访问”。报道称，金正恩正寻求深化与朝鲜最大贸易伙伴的关系，这与其屡次拒绝特朗普的外交示好形成对比；两国官方均未透露访问细节。",
-      "impact": "接待规格的定性释放双边关系升温信号，东北亚外交互动节奏可能随之变化，并影响外界对区域经贸与安全议题的预期。",
-      "nextStep": "关注访问的具体日程、随行人员与会后公开表述。",
+      "title": "2026 中国企业 500 强发布：国家电网蝉联榜首",
+      "summary": "中国企联发布 2026 中国企业 500 强，营收合计 110.48 万亿元，同比增长 0.30%。国家电网蝉联榜首，京东第八为前十唯一民企；阿里第 15、腾讯第 25、华为第 20、小米第 55。",
+      "impact": "对读者意味着这是观察中国大企业格局与研发投入趋势的一个截面，互联网科技企业位次多数上行。",
+      "nextStep": "关注后续分行业榜单与研发强度数据。",
+      "urgency": "low",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/034/575.htm",
+      "publishedAt": "2026-11-30T17:02:20+08:00",
+      "hits": []
+    },
+    {
+      "kind": "alert",
+      "title": "金正恩将访华，中方首次定性为国事访问",
+      "summary": "金正恩应习近平邀请访华，中方首次将其定性为国事访问。国事访问接待规格最高，一般举行隆重欢迎仪式，包括奏两国国歌、检阅仪仗队、鸣放21响礼炮等。",
+      "impact": "对读者意味着中朝高层往来升温，东北亚外交与安全议题可能迎来新的变量。",
+      "nextStep": "关注访问日期、会谈议题及是否发表联合文件。",
       "urgency": "high",
-      "source": "纽约时报中文网",
-      "sourceUrl": "https://cn.nytimes.com/asia-pacific/20261130/kim-jong-un-north-korea-china-visit/?utm_source=RSS",
-      "publishedAt": "2026-11-30T02:02:12+08:00",
+      "source": "BBC 中文",
+      "sourceUrl": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-30T16:20:13+08:00",
       "hits": []
     }
   ]
