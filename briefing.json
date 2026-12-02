@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T16:45:23+08:00",
-  "generatedAt": "2026-12-02T16:45:23+08:00",
+  "updatedAt": "2026-12-02T17:45:17+08:00",
+  "generatedAt": "2026-12-02T17:45:17+08:00",
   "tagline": "重要的事，清楚地摆在眼前。",
   "keywords": [
     "亚太会议",
@@ -20,10 +20,24 @@
   "items": [
     {
       "kind": "brief",
-      "title": "亚马逊发布首个开放权重模型Ergo",
-      "summary": "亚马逊发布其首个开放权重模型Ergo，拥有1.1万亿个参数，专为长时程智能体任务设计。该模型针对亚马逊Trainium3芯片和Bedrock优化，每秒可输出逾400个token，加速模式可达2000至2200个token。许可证禁止为绕过拒绝响应机制修改权重。",
-      "impact": "对读者意味着企业多了一个可与Claude、GPT互补的开放权重模型选项，AI智能体任务的成本与速度竞争加剧。",
-      "nextStep": "关注Ergo在Hugging Face的下载与第三方评测表现。",
+      "title": "韩国“全民 AI”服务将于12月15日上线",
+      "summary": "韩国副总理裴庆勋宣布，面向全体国民的人工智能服务“全民 AI”计划于12月15日正式上线，由 SK 电讯、KT、Kakao 三大财团承建。其性能号称达到海外付费 AI 的90%。",
+      "impact": "国家主导的普惠 AI 服务落地，可能降低韩国公众使用门槛，也为其他政府推动本土模型提供参考。",
+      "nextStep": "关注上线后的实际可用性、用户规模及本土模型表现。",
+      "urgency": "medium",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/035/722.htm",
+      "publishedAt": "2026-12-02T15:50:55+08:00",
+      "hits": [
+        "前沿AI"
+      ]
+    },
+    {
+      "kind": "brief",
+      "title": "亚马逊发布首个开放权重模型 Ergo，参数达1.1万亿",
+      "summary": "亚马逊发布首个开放权重模型 Ergo，拥有1.1万亿个参数，专为长时程智能体任务设计。运行在 Trainium3 芯片及 Amazon Bedrock 时，每秒输出逾400个 token，加速模式可达2000至2200个 token。",
+      "impact": "开放权重大模型竞争加剧，企业部署智能体时多了一个低成本、高性能选项，也推动云厂商芯片与模型绑定。",
+      "nextStep": "关注 Ergo 在 Hugging Face 的下载与第三方评测表现。",
       "urgency": "high",
       "source": "Solidot",
       "sourceUrl": "https://www.solidot.org/story?sid=86048",
@@ -34,103 +48,85 @@
       ]
     },
     {
-      "kind": "brief",
-      "title": "OpenAI Codex云端升级可操作浏览器和桌面",
-      "summary": "OpenAI宣布升级Codex Cloud，Codex除编写和执行代码外，还可在云端使用浏览器和桌面环境，打开应用、与UI元素交互，帮助查漏洞和改代码，无需电脑一直开着。云端环境初始连接耗时从2.54秒降至1.52秒。",
-      "impact": "对读者意味着AI编程代理从写代码扩展到端到端测试，开发者的调试与验收流程可能被重塑。",
-      "nextStep": "关注Codex Cloud对GitLab、SSH和HIPAA工作负载的支持落地。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/035/649.htm",
-      "publishedAt": "2026-12-02T14:42:50+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "智谱GLM-5.4 API上线开放平台",
-      "summary": "智谱宣布GLM-5.4 API正式上线开放平台，价格与上代一致：1M上下文输入8元/M token、输出28元/M token，缓存命中2元/M。该模型采用Loop Transformer架构，支持图片、视频、文件和文本输入。",
-      "impact": "对读者意味着国产旗舰模型在价格不变下提升多模态与复杂工作流能力，开发者可低成本试用。",
-      "nextStep": "关注GLM-5.4在编码与视频生成场景的实测口碑。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/035/646.htm",
-      "publishedAt": "2026-12-02T14:40:20+08:00",
-      "hits": [
-        "APEC",
-        "APEX",
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "奥尔特曼称下一代AI模型或为最聪明事物",
-      "summary": "在AWS re:Invent 2026大会上，OpenAI CEO奥尔特曼表示，下一代AI模型可能成为人类接触过的最聪明事物，到2027年底AI能力将与现在完全不同，并称AI协作正带来新的文艺复兴。",
-      "impact": "对读者意味着AI能力预期继续快速抬升，产品与职业规划需为2027年前后的模型跃迁留出空间。",
-      "nextStep": "关注OpenAI下一代模型发布节奏与AWS合作细节。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/035/641.htm",
-      "publishedAt": "2026-12-02T14:21:39+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
       "kind": "alert",
-      "title": "黄仁勋接受美众议院近12小时闭门听证",
-      "summary": "英伟达CEO黄仁勋12月1日在美国国会山接受近12小时闭门听证，称不记得安全审查细节，否认向黄乐泄露敏感信息，并承认个人生活错误。12月3日他还将出席参议院银行委员会公开听证。",
-      "impact": "对读者意味着英伟达的治理与出口合规风险仍受美国国会审视，黄仁勋个人风波可能影响公司决策与市场信心。",
-      "nextStep": "关注12月3日参议院公开听证的证词与两党议员追问。",
+      "title": "黄仁勋国会闭门作证逾八小时，称英伟达未违法",
+      "summary": "黄仁勋在美国国会闭门听证会上接受议员质询八个多小时，表示英伟达没有违反任何法律，不认为黄乐在与他往来期间为北京从事间谍活动，也不曾向黄乐提供任何机密信息。",
+      "impact": "英伟达在华业务与出口合规风险受到关注，相关调查可能影响芯片供应预期与政策走向。",
+      "nextStep": "关注国会后续是否公布调查结论或推动新的芯片出口限制。",
       "urgency": "high",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/035/634.htm",
-      "publishedAt": "2026-12-02T13:50:40+08:00",
+      "source": "纽约时报中文网",
+      "sourceUrl": "https://cn.nytimes.com/usa/20261202/congress-jensen-huang-hearings/?utm_source=RSS",
+      "publishedAt": "2026-12-02T10:58:44+08:00",
       "hits": [
-        "前沿AI",
+        "芯片",
         "英伟达",
         "黄仁勋"
       ]
     },
     {
-      "kind": "brief",
-      "title": "微软允许企业单独订阅Copilot",
-      "summary": "微软宣布自12月1日起，企业用户可单独订阅Copilot，无需同时购买Microsoft 365许可证，按用户按月或按年付费。独立版保留OpenAI、Anthropic等模型，并可使用Excel、PowerPoint和Word功能。",
-      "impact": "对读者意味着企业部署AI办公助手的门槛降低，可先小范围采购再决定是否整体迁移微软生态。",
-      "nextStep": "关注独立版Copilot的报价与实际功能限制。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/035/632.htm",
-      "publishedAt": "2026-12-02T13:36:46+08:00",
+      "kind": "alert",
+      "title": "纽时称近400台英伟达芯片服务器流入黄乐关联公司",
+      "summary": "《纽约时报》查阅企业登记及备案文件发现，在美国实施出口限制的情况下，近400台搭载英伟达先进芯片的服务器最终流入中国公司，这些公司均与黄乐及其家人有关联。",
+      "impact": "这反映先进芯片出口管制执行存在漏洞，可能加剧美国对华芯片管控收紧，并影响相关供应链。",
+      "nextStep": "关注美国商务部及国会是否就此启动调查或修订出口规则。",
+      "urgency": "high",
+      "source": "纽约时报中文网",
+      "sourceUrl": "https://cn.nytimes.com/business/20261202/nvidia-china-ai-chips/?utm_source=RSS",
+      "publishedAt": "2026-12-02T01:37:50+08:00",
       "hits": [
-        "前沿AI"
+        "芯片",
+        "英伟达",
+        "黄仁勋"
       ]
     },
     {
-      "kind": "brief",
-      "title": "Anthropic称模型发现后量子算法弱点",
-      "summary": "Anthropic称其内部模型在NIST批准的两类基于格的后量子算法ML-KEM和ML-DSA中发现缺陷，理论上可解决部分数学问题，但实际运行速度远慢于现有破解方法，对现有安全系统不构成实际威胁。",
-      "impact": "对读者意味着后量子加密迁移的长期信心受动摇，但短期内无需恐慌，相关标准仍可继续使用。",
-      "nextStep": "关注NIST与密码学界对ML-KEM、ML-DSA的复核结论。",
-      "urgency": "medium",
-      "source": "Solidot",
-      "sourceUrl": "https://www.solidot.org/story?sid=86040",
-      "publishedAt": "2026-12-01T17:58:26+08:00",
+      "kind": "alert",
+      "title": "Claude 宣布推迟新模型训练",
+      "summary": "Claude 宣布推迟新模型训练，并公开表示“我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来的控制权为代价构建它”。相关表态涉及前沿 AI 开发节奏与安全优先的取舍。",
+      "impact": "头部 AI 公司放缓训练节奏，可能影响前沿模型发布预期，也让 AI 安全治理讨论升温。",
+      "nextStep": "关注 Anthropic 后续是否披露推迟原因与新的训练时间表。",
+      "urgency": "high",
+      "source": "爱范儿",
+      "sourceUrl": "https://www.ifanr.com/1696778?utm_source=rss&utm_medium=rss&utm_campaign",
+      "publishedAt": "2026-12-01T06:16:00+08:00",
       "hits": [
         "前沿AI"
       ]
     },
     {
       "kind": "alert",
-      "title": "巴菲特去世，享年96岁",
-      "summary": "伯克希尔·哈撒韦宣布，最大股东和前CEO沃伦·巴菲特于12月1日去世，享年96岁。他以长期价值投资积累逾1600亿美元个人财富，2006年计划捐赠370亿美元，并与其他亿万富翁发起捐赠誓言。",
-      "impact": "对读者意味着一个投资时代的象征落幕，伯克希尔的交接与慈善捐赠安排将受关注。",
-      "nextStep": "关注伯克希尔后续治理安排与巴菲特遗产捐赠执行。",
+      "title": "美国防部称中国测试可击中卫星的新型太空武器",
+      "summary": "美国国防部称中国测试了一种新型太空武器，可击中卫星。路透社稍早引述匿名消息人士报道称，中国测试的是一种动能武器系统，可利用导弹或其他投射物击中卫星。",
+      "impact": "太空军事能力竞争升温，可能影响卫星安全、军控对话与相关防御产业。",
+      "nextStep": "关注中国官方回应及美国后续是否公布更多技术细节。",
+      "urgency": "medium",
+      "source": "BBC 中文",
+      "sourceUrl": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T15:11:23+08:00",
+      "hits": []
+    },
+    {
+      "kind": "alert",
+      "title": "金正恩国事访问中国并与习近平会谈",
+      "summary": "据中国央视报道，朝鲜领导人金正恩与中国国家主席习近平在北京举行的双边会谈已经结束。金正恩此次对中国进行国事访问，双方会谈内容与成果目前披露有限。",
+      "impact": "中朝高层互动可能影响东北亚局势与朝美对话前景，相关外交走向值得关注。",
+      "nextStep": "关注双方会后是否发布联合文件或披露具体合作事项。",
       "urgency": "high",
-      "source": "Solidot",
-      "sourceUrl": "https://www.solidot.org/story?sid=86047",
-      "publishedAt": "2026-12-02T14:38:47+08:00",
+      "source": "BBC 中文",
+      "sourceUrl": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-02T09:55:12+08:00",
+      "hits": []
+    },
+    {
+      "kind": "alert",
+      "title": "“股神”巴菲特逝世，享年96岁",
+      "summary": "伯克希尔·哈撒韦宣布，公司最大股东和前 CEO 沃伦·巴菲特于当地时间12月1日去世，享年96岁。他通过股票投资积累了超过1600亿美元个人财富，并以长期价值投资理念闻名。",
+      "impact": "全球投资界失去一位标志性人物，伯克希尔的权力交接、巴菲特投资哲学的延续以及公益捐赠安排都受到关注。",
+      "nextStep": "关注伯克希尔后续治理安排及巴菲特慈善捐赠的执行。",
+      "urgency": "high",
+      "source": "纽约时报中文网",
+      "sourceUrl": "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/?utm_source=RSS",
+      "publishedAt": "2026-12-02T02:08:51+08:00",
       "hits": []
     }
   ]
