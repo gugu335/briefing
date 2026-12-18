@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T00:44:56+08:00",
-  "generatedAt": "2026-12-19T00:44:56+08:00",
+  "updatedAt": "2026-12-19T01:44:53+08:00",
+  "generatedAt": "2026-12-19T01:44:54+08:00",
   "tagline": "重要的事，清楚地摆在眼前。",
   "keywords": [
     "亚太会议",
@@ -20,11 +20,25 @@
   "items": [
     {
       "kind": "brief",
-      "title": "OpenAI发布GPT-Live-1.2 支持全双工视频",
-      "summary": "OpenAI官网发布GPT-Live-1.2，标题标注该版本支持全双工视频；Hacker News相关讨论帖显示获得79点、15条评论。候选摘要未包含定价、开放范围等更多细节。",
-      "impact": "全双工视频交互是AI实时多模态助手的重要升级方向，可能推动实时视频通话类应用形态变化。",
-      "nextStep": "关注OpenAI官方公布的功能细节与可用地区。",
-      "urgency": "medium",
+      "title": "谷歌发布 Gemini Helium 模型，编程速度最高提升至2倍",
+      "summary": "谷歌推出 Gemini Helium 模型，拥有 100 万 Tokens 上下文，输入每百万 Tokens 1.5 美元、输出 7.5 美元；官方称默认思考档位达到上代 Hydrogen 最高智能评分，输出 Tokens 消耗减少 40% 以上，xhigh 档位编程回合完成速度最高提升至 2 倍。",
+      "impact": "对开发者和企业用户，模型在成本、速度与长上下文上的比较关系发生变化，需要重新评估现有工作流与模型选型。",
+      "nextStep": "关注第三方基准测试和实际开发场景中的吞吐与成本表现。",
+      "urgency": "high",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/044/345.htm",
+      "publishedAt": "2026-12-19T00:46:18+08:00",
+      "hits": [
+        "前沿AI"
+      ]
+    },
+    {
+      "kind": "brief",
+      "title": "OpenAI 推出 GPT-Live-1.2，支持全双工视频",
+      "summary": "OpenAI 发布 GPT‑Live‑1.2，支持全双工视频。该条目在 Hacker News 获得 171 分、56 条评论，显示技术社区对其关注度较高。",
+      "impact": "对关注实时 AI 交互的读者，全双工视频意味着语音与视频可同步双向处理，但实际可用范围和延迟仍待观察。",
+      "nextStep": "关注 OpenAI 官方公布的开放范围、延迟与定价。",
+      "urgency": "high",
       "source": "Hacker News",
       "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
       "publishedAt": "2026-12-19T00:04:39+08:00",
@@ -34,25 +48,11 @@
     },
     {
       "kind": "brief",
-      "title": "AI短剧工具巨日禄宣布尽可能脱离字节Seedance",
-      "summary": "AI短剧工具巨日禄创始人杰夫发文《远离Seedance或许是唯一出路》，宣布将尽可能脱离字节跳动Seed系列视频模型，并指字节在AI剧生态中既当裁判又当运动员；火山引擎回应称行业充分竞争，客户可自由比较、自由切换模型，字节坚持开放合作。",
-      "impact": "模型供应商与内容平台边界重叠引发客户顾虑，AI视频工具生态的开放性与独立性成为竞争焦点。",
-      "nextStep": "关注其他AI短剧工具是否跟进切换模型及字节的后续回应。",
+      "title": "清华博士后借助 GPT-6.3 找到椭圆曲线离散对数经典算法",
+      "summary": "清华大学博士后张凯羿 12 月 16 日公开 37 页预印本，称在 OpenAI GPT-6.3 Astra 辅助下找到求解椭圆曲线离散对数问题的经典算法，未依赖量子计算机；论文标注主要由 AI 生成，人类理解程度：无，但一个核心结论已有完整 Lean 4 形式化证明。",
+      "impact": "对关注 AI 参与科研的读者，这是一个 AI 产出数学结果但人类理解缺位的争议案例，可验证性比宣称本身更关键。",
+      "nextStep": "关注同行评议及 Lean 4 形式化证明的独立复核。",
       "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/044/311.htm",
-      "publishedAt": "2026-12-18T20:47:06+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "清华博士后称用GPT-6.3 Astra找到椭圆曲线离散对数算法",
-      "summary": "清华大学博士后张凯羿12月16日公开37页预印本，称在OpenAI GPT-6.3 Astra辅助下找到求解椭圆曲线离散对数问题的经典算法，不依赖量子计算机；论文标注主要由AI生成、人类理解程度为无，核心结论有Lean 4形式化证明。",
-      "impact": "若结论获同行认可，将影响密码学与AI科研可信度讨论；由AI生成且人类未完全理解的论文也考验学术评审机制。",
-      "nextStep": "关注数学界对该预印本的同行评议与复现进展。",
-      "urgency": "high",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/044/301.htm",
       "publishedAt": "2026-12-18T19:56:00+08:00",
@@ -62,24 +62,10 @@
     },
     {
       "kind": "brief",
-      "title": "美光2027年HBM产能售罄 价格将显著上涨",
-      "summary": "美光在2027财年第一财季财报文件及电话会上宣布，其2027日历年高带宽内存产能已全部售罄，价格与供货规模均已敲定；新合同价格自2027年1月1日起生效，较2026年显著上行，并已开始向多家客户提供HBM4E样品。",
-      "impact": "AI加速器所需的高带宽内存供应持续紧张且价格上涨，可能传导至AI服务器与相关终端成本。",
-      "nextStep": "关注HBM4E量产节奏及其他存储厂商的定价动向。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/044/252.htm",
-      "publishedAt": "2026-12-18T18:28:39+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "OpenAI发布重组后首份报告：周活超12亿",
-      "summary": "OpenAI发布2025年资本重组后首份公共利益影响力报告，称截至2026年10月产品周活跃用户超过12亿，覆盖180个国家和地区、近150种语言，超过90%周活用户使用免费方案，每周超3亿用户提出健康相关问题；2026年曾两次暂停前沿模型训练。",
-      "impact": "显示AI助手已具备全球公共基础设施规模，免费用户占绝大多数，模型安全、青少年保护与健康相关问题成为其公开承诺的一部分。",
-      "nextStep": "关注OpenAI年度报告的后续披露及安全事件记录。",
+      "title": "OpenAI 发布首份重组后公共利益报告：周活超12亿",
+      "summary": "OpenAI 12 月 17 日发布 2026 年度公共利益影响力报告，称截至 2026 年 10 月产品周活跃用户超过 12 亿，覆盖 180 个国家和地区、近 150 种语言；超过 90% 的周活用户使用免费方案，2026 年 9 月近 90% 周活用户在美国以外，印度为最大市场。",
+      "impact": "对关注前沿 AI 普及的读者，这组数据说明 OpenAI 用户规模已覆盖全球大多数地区，且免费用户占绝对多数，其安全与治理承诺的影响面很大。",
+      "nextStep": "关注报告后续年度披露及安全与对齐承诺的执行情况。",
       "urgency": "high",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/044/217.htm",
@@ -90,11 +76,11 @@
     },
     {
       "kind": "brief",
-      "title": "Anthropic悬赏最高1亿美元验证AI生成的生物学假说",
-      "summary": "Anthropic称其Claude智能体团队分析公开基因组数据，两个月内生成数万个新生物学假说，并将其中数百个汇成Claude Conjectures，提供最高1亿美元资助独立研究者实验验证；每个获批项目获12万美元初始资助及10万美元Claude使用额度。",
-      "impact": "前沿AI开始规模化生成可验证的科学假说，实验验证的资金与科研资源可能向AI提出的问题集中，也考验学术界的评审与复现能力。",
-      "nextStep": "关注首批获批项目名单及实验验证结果。",
-      "urgency": "high",
+      "title": "Anthropic 设1亿美元资金验证 AI 生成生物学猜想",
+      "summary": "Anthropic 称 Claude AI 智能体团队分析公开基因组数据，两个月生成数万个新生物学假说，并将数百个汇成 Claude Conjectures；提供最高 1 亿美元支持独立研究人员实验验证，每个获批项目获 12 万美元初始资助及 10 万美元 Claude 使用额度。",
+      "impact": "对关注 AI 科研应用的读者，这是 AI 生成假说进入实验验证环节的案例，重点在于验证机制而非生成数量。",
+      "nextStep": "关注首批获批项目能否在六个月内公开可复现进展。",
+      "urgency": "medium",
       "source": "Solidot",
       "sourceUrl": "https://www.solidot.org/story?sid=86206",
       "publishedAt": "2026-12-18T16:35:43+08:00",
@@ -104,15 +90,33 @@
     },
     {
       "kind": "brief",
-      "title": "美商务部长预计黄乐将因英伟达丑闻被起诉",
-      "summary": "纽约时报中文网报道，美商务部长卢特尼克在参议院作证时表示，他认为黄乐参与芯片走私，预计她很快会受到起诉；报道称这一信息披露未获司法部明确确认，黄乐是中国公民，不太可能被引渡至美国受审。",
-      "impact": "显示美国对英伟达芯片流向中国的审查升级，可能牵动相关企业与供应链的合规安排。",
-      "nextStep": "关注美国司法部是否正式提出指控及英伟达的公开回应。",
-      "urgency": "high",
+      "title": "芯片制造商逃避监管多年，英伟达会是例外吗",
+      "summary": "纽约时报报道，两年前英特尔等公司曾因疏于审计分销商、忽视可疑销售等问题被国会质询，但许多大型芯片制造商至今未在公司最高管理层设立合规官，也没有企业因这些疏漏受罚；英伟达芯片正处于美中围绕人工智能主导权的地缘政治较量中心。",
+      "impact": "对关注黄仁勋和英伟达的读者，出口管制与合规问责可能继续升温，相关听证和调查值得留意。",
+      "nextStep": "关注国会后续听证以及司法部是否对芯片走私展开正式调查。",
+      "urgency": "medium",
       "source": "纽约时报中文网",
-      "sourceUrl": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/?utm_source=RSS",
-      "publishedAt": "2026-12-18T09:59:13+08:00",
+      "sourceUrl": "https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/?utm_source=RSS",
+      "publishedAt": "2026-12-18T08:47:37+08:00",
       "hits": [
+        "前沿AI",
+        "芯片",
+        "英伟达",
+        "黄仁勋"
+      ]
+    },
+    {
+      "kind": "brief",
+      "title": "黄仁勋国会听证承认与更多外籍人士有性关系",
+      "summary": "在上周一场美国国会机密听证会中，英伟达黄仁勋坦承，发生婚外性关系的数量超出先前说法，涉及多国女性，包含一名台湾女性；其公司与芯片出口监管问题也再度受质疑。",
+      "impact": "对关注黄仁勋和英伟达的读者，这一披露叠加出口监管争议，意味着公司治理与地缘政治风险仍是后续舆论焦点。",
+      "nextStep": "关注黄仁勋或英伟达是否就此正式回应，以及国会是否追加听证。",
+      "urgency": "high",
+      "source": "BBC 中文",
+      "sourceUrl": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T14:51:36+08:00",
+      "hits": [
+        "前沿AI",
         "芯片",
         "英伟达",
         "黄仁勋"
@@ -120,19 +124,15 @@
     },
     {
       "kind": "alert",
-      "title": "黄仁勋在美机密听证会承认婚外性关系涉多国女性",
-      "summary": "BBC中文报道，在上周一场美国国会机密听证会中，英伟达黄仁勋坦承发生婚外性关系的数量超出先前说法，涉及多国女性，包含一名台湾女性；公司与芯片出口监管问题也再度受到质疑。",
-      "impact": "英伟达CEO个人争议与芯片出口监管质疑叠加，可能影响公司声誉及美国国会后续政策讨论。",
-      "nextStep": "关注美国国会后续听证安排及英伟达对出口合规问题的回应。",
+      "title": "思科防火墙 CVSS 10.0 漏洞正被利用",
+      "summary": "思科披露 Secure Firewall ASA 和 FTD 一个 CVSS 10.0 漏洞，允许未认证攻击者通过特制 HTTP 请求执行任意代码，目前正被利用；可导致设备崩溃，或以 root 权限执行任意代码。Censys 称在线 ASA 和 FTD 主机逾 13.2 万台，但无法评估其中多少台存在该漏洞。",
+      "impact": "对使用思科防火墙的组织，这意味着相关设备可能被完全控制，需优先排查资产并关注修复。",
+      "nextStep": "核对设备版本与官方修复指引，优先处理暴露在互联网的管理接口。",
       "urgency": "high",
-      "source": "BBC 中文",
-      "sourceUrl": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T14:51:36+08:00",
-      "hits": [
-        "芯片",
-        "英伟达",
-        "黄仁勋"
-      ]
+      "source": "Solidot",
+      "sourceUrl": "https://www.solidot.org/story?sid=86209",
+      "publishedAt": "2026-12-18T23:46:54+08:00",
+      "hits": []
     }
   ]
 }
