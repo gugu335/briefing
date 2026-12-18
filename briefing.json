@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T11:44:57+08:00",
-  "generatedAt": "2026-12-18T11:44:58+08:00",
+  "updatedAt": "2026-12-18T12:45:35+08:00",
+  "generatedAt": "2026-12-18T12:45:36+08:00",
   "tagline": "重要的事，清楚地摆在眼前。",
   "keywords": [
     "亚太会议",
@@ -20,11 +20,11 @@
   "items": [
     {
       "kind": "brief",
-      "title": "Mistral预览新模型，称以约55%参数对标DeepSeek V4.1 Flash",
-      "summary": "法国Mistral AI发布Mistral 5 Nano/Flash预览版，与英伟达联合预训练。AA智能指数中，95B-A7B的Nano得分35.6，422B-A24B的Flash得40.4，接近763B的DeepSeek V4.1 Flash 1214的40.6；测试成本约587美元，低约6%。",
-      "impact": "对读者意味着：前沿模型竞争正从参数规模转向效率与成本，开源与联合预训练让更小模型成为可用选项，使用方可按价格和性能更细地选择。",
-      "nextStep": "关注两款模型正式发布后的定价与第三方基准复测结果。",
-      "urgency": "medium",
+      "title": "Mistral 发布 5 Nano/Flash 预览版",
+      "summary": "Mistral AI 与英伟达联合预训练的 Mistral 5 Nano/Flash 预览版发布，AA 智能指数分别得 35.6 与 40.4 分，后者与 763B 的 DeepSeek V4.1 Flash 接近，成本低约 6%。",
+      "impact": "小参数开源模型在公开基准上已能贴近超大模型，读者在做模型选型和成本测算时多了一个可对比的参照。",
+      "nextStep": "关注正式版权重开放时间与第三方复测结果。",
+      "urgency": "high",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/930.htm",
       "publishedAt": "2026-12-18T11:26:05+08:00",
@@ -35,28 +35,11 @@
     },
     {
       "kind": "brief",
-      "title": "美商务部长国会作证：英伟达芯片走私非商务部之过",
-      "summary": "商务部长卢特尼克在参议院银行委员会为先进AI芯片流入中国辩解，称“走私总是会发生的”，并把监管迟缓责任推给财政部和司法部。他说预计中国公民黄乐很快会因英伟达丑闻被起诉，但司法部未确认。",
-      "impact": "对读者意味着：美方对华芯片出口管制的问责焦点从企业转向监管机构分工，出口合规与执法节奏可能变化；两党议员质疑未消除，相关议题仍将持续发酵。",
-      "nextStep": "关注司法部是否确认对黄乐的刑事指控及国会后续动作。",
+      "title": "Anthropic 开放 AI 科研线索目录并设 1 亿美元资助",
+      "summary": "Anthropic 分子生物学团队用数千个 Claude 智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条，整理为开放目录 Claude Conjectures，并启动最高 1 亿美元的科研资助计划支持实验验证。",
+      "impact": "AI 批量提出假说、人类团队负责实验验证的科研分工正在成形，这会影响相关领域的研究资源分配和验证优先级。",
+      "nextStep": "关注目录的具体条目、资助申请细则以及首批实验验证结果。",
       "urgency": "high",
-      "source": "纽约时报中文网",
-      "sourceUrl": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/?utm_source=RSS",
-      "publishedAt": "2026-12-18T10:19:34+08:00",
-      "hits": [
-        "前沿AI",
-        "芯片",
-        "英伟达",
-        "黄仁勋"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "Anthropic开放Claude Conjectures目录，设1亿美元验证资助",
-      "summary": "Anthropic公布为期两个月的研究成果：数千个Claude智能体分析公开基因组数据，生成数万条候选发现，筛选后保留数百条，整理为开放目录Claude Conjectures；同时启动最高1亿美元的科研资助，支持科学家用实际实验验证这些线索。",
-      "impact": "对读者意味着：AI参与科学发现的产出开始以可验证清单形式公开，科研团队可据此申报资助，但所有线索仍需专业实验确认，不能当作结论。",
-      "nextStep": "关注首批获资助的验证项目及实验结果。",
-      "urgency": "medium",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/850.htm",
       "publishedAt": "2026-12-18T10:13:43+08:00",
@@ -66,11 +49,41 @@
     },
     {
       "kind": "brief",
-      "title": "英伟达提出GPU租金分成新模式，股价大涨11.75%",
-      "summary": "彭博社称，英伟达向云服务商提出新商业条款：保留美国境外数据中心服务器所有权，按GPU每小时租金分成，先拿约5美元，5至8美元归云服务商，超出部分双方再分。消息带动英伟达股价涨11.75%至137.77美元，市值3.31万亿美元。",
-      "impact": "对读者意味着：AI算力租赁的定价与利润分配可能重塑，英伟达从卖芯片扩展到分享算力收入，云服务商的成本结构和议价空间会受影响。",
-      "nextStep": "关注英伟达与云服务商能否敲定最终条款及适用部署范围。",
+      "title": "美商务部长称预计黄乐将因英伟达丑闻被起诉",
+      "summary": "美国商务部长卢特尼克在参议院银行委员会作证时表示，他认为黄乐参与英伟达芯片走私，预计很快会有刑事指控；该信息披露未获司法部确认，黄乐为中国公民，不太可能被引渡至美国。",
+      "impact": "芯片走私案可能进入刑事追责阶段，案件指向英伟达芯片流向与出口管制漏洞，读者需要留意相关指控是否会牵出更多合规问题。",
+      "nextStep": "关注司法部是否正式提起指控，以及卢特尼克说法能否被证实。",
       "urgency": "high",
+      "source": "纽约时报中文网",
+      "sourceUrl": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/?utm_source=RSS",
+      "publishedAt": "2026-12-18T09:59:13+08:00",
+      "hits": [
+        "芯片",
+        "英伟达",
+        "黄仁勋"
+      ]
+    },
+    {
+      "kind": "brief",
+      "title": "Meta 发布 Muse Realtime Voice 语音模型",
+      "summary": "Meta 推出语音对语音模型 Muse Realtime Voice，跳过转录与合成环节，响应时间为几百毫秒；在 Artificial Analysis 语音指数中得分 87，每小时成本约 1.41 美元，支持中文。",
+      "impact": "实时语音对话的单位成本明显降低，中文语音智能体的实现门槛随之下降，读者在评估语音助手方案时多了一个低成本选项。",
+      "nextStep": "关注开发者开放范围、中文实测表现与后续定价调整。",
+      "urgency": "medium",
+      "source": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/043/840.htm",
+      "publishedAt": "2026-12-18T09:52:14+08:00",
+      "hits": [
+        "前沿AI"
+      ]
+    },
+    {
+      "kind": "brief",
+      "title": "英伟达向云服务商提出 GPU 租金收入分成方案",
+      "summary": "据彭博社报道，英伟达向云服务商提出新商业模式：保留美国境外数据中心服务器的所有权，按 GPU 每小时租金分成，英伟达先拿走约 5 美元，5 至 8 美元部分归云服务商，超过 8 美元再分成。",
+      "impact": "如果方案实施，英伟达将从出售芯片延伸到参与算力租赁收入，云服务商的成本结构和议价方式都会随之变化。",
+      "nextStep": "关注云服务商是否签约，以及 Vera Rubin 200 的部署时间表。",
+      "urgency": "medium",
       "source": "IT之家",
       "sourceUrl": "https://www.ithome.com/1/043/823.htm",
       "publishedAt": "2026-12-18T09:07:55+08:00",
@@ -81,41 +94,12 @@
       ]
     },
     {
-      "kind": "brief",
-      "title": "英伟达承诺维持Hugging Face中立性",
-      "summary": "针对外界对近130亿美元收购Hugging Face的疑虑，英伟达企业AI产品副总裁博伊塔诺表示将维持平台中立，不会辜负1800万用户的信任，称破坏中立反而会损害收购标的的价值；他并称政策制定者与公司沟通意愿未变。",
-      "impact": "对读者意味着：如果收购落地，AI模型社区的所有权与中立性将成为关注点，平台的使用与分发规则可能受到更多审视。",
-      "nextStep": "关注交易是否进入正式监管审查及英伟达对社区规则的进一步承诺。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/043/806.htm",
-      "publishedAt": "2026-12-18T07:51:33+08:00",
-      "hits": [
-        "前沿AI",
-        "英伟达"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "谷歌就儿童隐私违规支付10亿美元和解，允许关闭学生AI功能",
-      "summary": "谷歌与美国联邦贸易委员会达成和解，支付10亿美元，以解决未经家长同意向13岁以下儿童默认开启Gemini等AI功能的指控。未来数月，K-12学校管理员可选择不含AI Overviews、AI Mode和Google Lens的搜索版本，家长也可通过Family Link关闭这些功能。",
-      "impact": "对读者意味着：学校和家长对孩子使用AI工具的开关权首次被明确，面向未成年人的AI产品在默认设置与家长同意流程上可能被更多厂商调整。",
-      "nextStep": "关注上述控制功能的上线时间以及其他AI厂商是否跟进。",
-      "urgency": "medium",
-      "source": "IT之家",
-      "sourceUrl": "https://www.ithome.com/1/043/805.htm",
-      "publishedAt": "2026-12-18T07:46:54+08:00",
-      "hits": [
-        "前沿AI"
-      ]
-    },
-    {
-      "kind": "brief",
-      "title": "黄仁勋在国会听证中承认与更多外籍人士有过性关系",
-      "summary": "BBC中文报道，黄仁勋在上周一场美国国会机密听证会中承认，发生婚外性关系的数量超出先前说法，涉及多国女性，包括一名台湾女性；报道称英伟达与芯片出口监管问题也再度受到质疑。",
-      "impact": "对读者意味着：涉及英伟达高管的国会听证内容正从出口管制延伸到个人行为，这可能影响公司在华盛顿的信誉与监管沟通。",
-      "nextStep": "关注该听证内容是否被国会正式公开，以及英伟达的回应。",
-      "urgency": "medium",
+      "kind": "alert",
+      "title": "黄仁勋国会承认与更多外籍人士有婚外性关系",
+      "summary": "在美国国会一场机密听证会上，英伟达 CEO 黄仁勋承认发生婚外性关系的数量超出先前说法，涉及多国女性，包含一名台湾女性；公司与芯片出口监管问题也再度受质疑。",
+      "impact": "高管个人行为与芯片出口监管同时被追问，公司治理和政商关系成为关注焦点，读者需要注意这些争议对公司政策沟通的影响。",
+      "nextStep": "关注听证会后续披露及国会对英伟达出口问题的追问。",
+      "urgency": "high",
       "source": "BBC 中文",
       "sourceUrl": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T14:51:36+08:00",
@@ -126,11 +110,25 @@
       ]
     },
     {
+      "kind": "brief",
+      "title": "Google 就儿童隐私指控与 FTC 和解，付 10 亿美元",
+      "summary": "Google 与 FTC 就儿童在线隐私指控达成和解，支付 10 亿美元，允许家长禁用 Gemini，学校可选用不含 AI Mode、AI Overviews 与 Google Lens 的搜索版本。",
+      "impact": "家长和学校从此有了明确退出 AI 功能的途径，教育场景的 AI 部署多了一条选择，这也说明监管开始约束默认开启 AI 功能。",
+      "nextStep": "关注和解协议的具体执行方式，以及其他平台是否跟进类似的退出开关。",
+      "urgency": "medium",
+      "source": "BBC 中文",
+      "sourceUrl": "https://www.bbc.com/zhongwen/articles/c6y977q330z3o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T14:38:46+08:00",
+      "hits": [
+        "前沿AI"
+      ]
+    },
+    {
       "kind": "alert",
       "title": "纽约州总检察长对英伟达展开调查",
-      "summary": "据纽约时报中文网报道，纽约州总检察长詹姆斯对英伟达展开调查。报道称，自黄仁勋与黄乐的关系曝光以来，英伟达和特朗普政府一直深陷危机，此次调查标志危机进一步升级；上个月加州总检察长也已向英伟达发出传票。",
-      "impact": "对读者意味着：英伟达除出口监管外，还面临州一级司法审查，调查可能涉及其披露和合规安排；芯片议题上各方表态与市场情绪短期更易波动。",
-      "nextStep": "关注纽约州与加州调查是否进入正式取证或传票升级阶段。",
+      "summary": "纽约州总检察长詹姆斯对英伟达展开调查。自黄仁勋与黄乐的关系曝光以来，英伟达和特朗普政府深陷危机，上个月加州总检察长已向英伟达发出传票。",
+      "impact": "这意味着英伟达面临的监管压力从国会听证扩展到州一级司法调查，芯片出口合规问题仍在持续发酵，相关讨论会影响外界对 AI 算力供应链稳定性的判断。",
+      "nextStep": "关注纽约州与加州调查的下一步动作，以及英伟达对传票的回应。",
       "urgency": "high",
       "source": "纽约时报中文网",
       "sourceUrl": "https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/?utm_source=RSS",
